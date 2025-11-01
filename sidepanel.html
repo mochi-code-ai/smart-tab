@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Smart Tab</title>
+    <link rel="stylesheet" href="sidepanel.css">
+  </head>
+  <body>
+    <div class="container">
+      <div class="settings-pane" role="region" aria-label="Settings pane">
+        <h4 class="panel-title">Summarizer Options</h4>
+        <div class="summarizer-options">
+          <div class="option-group">
+            <label for="summaryType">Type:</label>
+            <select id="summaryType" class="input">
+              <option value="key-points">Key Points</option>
+              <option value="tldr">TL;DR</option>
+              <option value="teaser">Teaser</option>
+              <option value="headline">Headline</option>
+            </select>
+          </div>
+          <div class="option-group">
+            <label for="summaryLength">Length:</label>
+            <select id="summaryLength" class="input">
+              <option value="short">Short</option>
+              <option value="medium" selected>Medium</option>
+              <option value="long">Long</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <div class="top-pane" id="topPane" contenteditable="false" aria-label="Top pane - tab list">
+        <!-- Tab list will be rendered here by visual.js -->
+      </div>
+
+      <div class="bottom-pane" role="region" aria-label="Terminal pane">
+        <h4 class="panel-title">Ask your AI Agent For The Tab:</h4>
+        <div class="terminal-output" id="terminalOutput"></div>
+        <div class="terminal-input">
+          <div class="prompt">$</div>
+          <input id="cmdInput" class="input" type="text" placeholder="Type a command and press Enter" autocomplete="off" />
+          <div class="controls">
+            <button id="clearBtn">Clear</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- External script controlling the terminal output -->
+    <script src="visual.js" type="module"></script>
+    <script src="terminal.js" type="module"></script>
+  </body>
+</html>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 128 128" aria-labelledby="title">
+  <title>Smart Tab 48</title>
+  <rect width="128" height="128" rx="18" fill="#0f62fe" />
+  <path d="M16 56c0-12 8-20 20-20h56c12 0 20 8 20 20v36c0 12-8 20-20 20H36c-12 0-20-8-20-20V56z" fill="#ffffff" opacity="0.12"/>
+  <path d="M36 44h56c8 0 12 4 12 12v36c0 8-4 12-12 12H36c-8 0-12-4-12-12V56c0-8 4-12 12-12z" fill="#ffffff"/>
+  <text x="64" y="88" font-family="Inter, Roboto, Arial, sans-serif" font-size="52" text-anchor="middle" fill="#0f62fe" font-weight="700">ST</text>
+</svg>
